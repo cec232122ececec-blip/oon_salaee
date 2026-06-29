@@ -1,0 +1,1 @@
+let t=0;function add(n,p){t+=p;let d=t>=100?0:50;document.getElementById('cart').innerText='Cart Total: ₹'+(t+d)+' (Delivery ₹'+d+')';alert(n+' added');}
